@@ -1,2 +1,3 @@
 text.txt olustu
 commit eklendi
+degisiklikler yapıldı
